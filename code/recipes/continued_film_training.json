@@ -1,0 +1,11 @@
+{
+  "prototypes": 256,
+  "visible_fraction": 0.25,
+  "crop_min": 0.65,
+  "student_temp": 0.1,
+  "teacher_temp": 0.04,
+  "ema": 0.996,
+  "center_ema": 0.9,
+  "reconstruction_weight": 1,
+  "epochs": 20
+}

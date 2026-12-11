@@ -1,0 +1,5 @@
+Mapping periodontal bone defects before regenerative treatment using few-shot vision-language alignment
+Manuscript and clinical materials © their respective rights holders.
+
+BiomedCLIP · MIT license
+https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224
